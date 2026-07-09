@@ -1,0 +1,23 @@
+# Build output
+target/
+*.jar
+*.war
+
+# Env files (never commit real secrets)
+../.env
+.env.*
+!../.env
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
